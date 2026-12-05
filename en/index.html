@@ -1,0 +1,116 @@
+<!doctype html>
+<!-- Generated automatically from the canonical policy text. Manual edits will be lost. -->
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Privacy Policy of the ElectroBoard app</title>
+    <meta name="description" content="Privacy policy of the ElectroBoard mobile application (Android, com.electroboard.mobile)." />
+    <link rel="canonical" href="https://hello3world.github.io/electroboard-privacy-policy/en/" />
+    <link rel="alternate" hreflang="ru" href="https://hello3world.github.io/electroboard-privacy-policy/" />
+    <link rel="alternate" hreflang="en" href="https://hello3world.github.io/electroboard-privacy-policy/en/" />
+    <link rel="stylesheet" href="../assets/privacy.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <p class="brand">ElectroBoard</p>
+      <nav class="lang" aria-label="Language selection">
+        <a href="../">Русский</a>
+        <a href="./" aria-current="true">English</a>
+      </nav>
+    </header>
+    <main class="policy">
+      <h1>Privacy Policy of the ElectroBoard app</h1>
+      <p class="meta">
+        <span>Effective date: <strong>2026-12-05</strong></span>
+        <span>App version: <strong>0.1.10</strong> (<code>com.electroboard.mobile</code>)</span>
+      </p>
+      <p>This privacy policy describes what data the ElectroBoard mobile application (Android, package identifier <code>com.electroboard.mobile</code>) processes, what data it does not process, and how the user controls that processing.</p>
+      <p>ElectroBoard is an offline electrical panel builder. The primary mode of operation requires no network connection and involves no transfer of user data.</p>
+      <section id="section-1">
+        <h2>1. Data that stays on the device only</h2>
+        <p>The following data is created and stored exclusively in the app's private storage on the user's device and is never transferred to the developer:</p>
+        <ul>
+          <li><strong>project content</strong>: project names, enclosure and DIN-rail configuration, placed devices and their designations, descriptions of consumers and circuit groups, cable cross-sections and installation methods, supply parameters, diagrams (logical and wiring), check results, bill of materials;</li>
+          <li><strong>app settings</strong>: selected interface language, first-run completion flag, telemetry consent flag;</li>
+          <li><strong>local crash journal</strong>: error type and call-stack frames without message texts.</li>
+        </ul>
+        <p>Uninstalling the app deletes all of the data listed above irrecoverably. An individual project is deleted inside the app: Settings → "Projects" → "Delete project".</p>
+        <p>Automatic backup of app data by the operating system is disabled (<code>android:allowBackup="false"</code>): local copies are not transferred to the device's cloud services.</p>
+      </section>
+      <section id="section-2">
+        <h2>2. Data that can leave the device</h2>
+        <p>Data is transferred outside the device only in the following cases:</p>
+        <ol>
+          <li><strong>Document export — only on an explicit user action.</strong> When the user chooses "Share" or "Save to files", the generated PNG or PDF file is handed over by the operating system to the app the user selected. The developer does not receive or store that file.</li>
+          <li><strong>Support or feedback request — only on an explicit user action.</strong> Pressing the corresponding button opens a mail client or Telegram; the user composes and sends the message content themselves.</li>
+          <li><strong>Telemetry — only when the user has explicitly enabled it and only when a server is configured.</strong> See section 3.</li>
+        </ol>
+        <p>The app has no other data transfer channels. It contains no advertising, analytics or third-party tracking SDKs.</p>
+      </section>
+      <section id="section-3">
+        <h2>3. Telemetry: data composition and sending conditions</h2>
+        <p>Telemetry is <strong>disabled by default</strong> and is enabled only manually: Settings → "Send anonymous telemetry". Declining telemetry does not limit the app's functionality.</p>
+        <p>With telemetry enabled, the app sends a limited set of events to the developer's server. Data sent:</p>
+        <ul>
+          <li><strong>device identifier</strong> — a randomly generated UUID created on the first install. It is not an advertising identifier, is not linked to the user's identity and does not make it possible to establish that identity;</li>
+          <li><strong>app version, operating system name and version, interface language</strong>;</li>
+          <li><strong>counters and closed identifiers from the app's catalogue</strong>: number of modules and rails of the selected enclosure, catalogue item identifier of a device and its width in modules, number of wires and notes on diagrams, number of passed and failed checks, export format and duration, number of days since installation (as a range).</li>
+        </ul>
+        <p>The app <strong>does not send</strong> the following data, and this is enforced by a closed event dictionary:</p>
+        <ul>
+          <li>project names, device designations and markings, consumer descriptions;</li>
+          <li>any free-form strings, check texts and error messages;</li>
+          <li>email address, name, user contacts;</li>
+          <li>device model, advertising identifiers (IDFA, AndroidID, IMEI, MAC);</li>
+          <li>geolocation, IP address in the request body, photos, screenshots and attachments.</li>
+        </ul>
+        <p>The crash journal is kept locally and is not sent in the current version of the app: the manual report-sending interface has been removed and there is no automatic sending.</p>
+        <p>The developer's server may briefly use the network address from which a request arrives as a rate-limit key (abuse protection). The app does not send this address in the request body, the server does not write it to logs and does not retain it beyond the rate-limit window, and it is not linked to user data.</p>
+      </section>
+      <section id="section-4">
+        <h2>4. How to withdraw consent and delete data</h2>
+        <ul>
+          <li><strong>Disabling telemetry</strong> in the app settings immediately stops collection and deletes the accumulated local buffer of events that have not yet been sent.</li>
+          <li><strong>A deletion request</strong> for data already received by the developer, as well as a request for a copy of that data, is sent to the contact address given in section 8. Requests are processed within 30 calendar days.</li>
+          <li><strong>Uninstalling the app</strong> from the device deletes all local data (section 1).</li>
+        </ul>
+      </section>
+      <section id="section-5">
+        <h2>5. Accounts</h2>
+        <p>The app requires no registration and creates no accounts. It contains no input forms for name, email address, phone number or password. Synchronisation of projects between devices is not provided in the current version.</p>
+      </section>
+      <section id="section-6">
+        <h2>6. Android permissions</h2>
+        <p>The app requests the following permissions:</p>
+        <ul>
+          <li><strong>internet access (<code>INTERNET</code>)</strong> — required to open external links (email, Telegram, the page of this policy) and for telemetry when it is enabled;</li>
+          <li><strong>read and write external storage (<code>READ_EXTERNAL_STORAGE</code>, <code>WRITE_EXTERNAL_STORAGE</code>)</strong> — requested only on devices with Android 12 and below (<code>maxSdkVersion="32"</code> restriction) and needed by the system "Share" sheet when exporting a document. Not requested on Android 13 and newer.</li>
+        </ul>
+        <p>The app <strong>does not request</strong> access to location, camera, microphone, contacts, calendar, SMS or the installed app list, does not request permission to display over other windows, and does not use Accessibility services.</p>
+        <p>Transfer of data over unencrypted HTTP is prohibited by the build configuration (<code>android:usesCleartextTraffic="false"</code>): network requests are made over HTTPS only.</p>
+      </section>
+      <section id="section-7">
+        <h2>7. Children</h2>
+        <p>The app is addressed to adult professionals — electricians, power engineers and installation crews — and is not intended for children. The app does not knowingly collect children's data and contains no features aimed at a child audience.</p>
+      </section>
+      <section id="section-8">
+        <h2>8. Who processes the data and how to contact us</h2>
+        <p>The developer of the ElectroBoard app.</p>
+        <p>Contact address for privacy questions, data deletion requests and complaints: <strong>e.pavlovich29@gmail.com</strong></p>
+        <p>The same address is used for in-app feedback (Settings → "About" → "Feedback").</p>
+      </section>
+      <section id="section-9">
+        <h2>9. Changes to this policy</h2>
+        <p>When the composition of the processed data or the processing methods change, this policy is updated. The updated version is published at the same address with a replaced effective date, and inside the app — in the next build. Material changes are additionally noted in the app's "What's New" text in the store.</p>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <p>Published version of the privacy policy of the ElectroBoard app.</p>
+      <p>
+        ElectroBoard · <code>com.electroboard.mobile</code> ·
+        <a href="mailto:e.pavlovich29@gmail.com">e.pavlovich29@gmail.com</a>
+      </p>
+    </footer>
+  </body>
+</html>
